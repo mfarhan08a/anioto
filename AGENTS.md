@@ -96,10 +96,10 @@ Use `npm run coverage` when coverage is relevant. For helper changes, also run:
 - Historical reports in `docs/` are dated evidence, not current test totals or status.
   In particular, the six-case follow-up supersedes some unresolved examples in
   `docs/GENERAL_LOOKUP_ROOT_CAUSE.md`.
-- A fresh dependency install previously failed resolving
-  `@humanwhocodes/retry ^0.8.0` through `@humanfs/node`. Do not claim clean-install
-  verification from a passing existing `node_modules` tree, or silently rewrite
-  unrelated dependencies to bypass it. Recheck before treating it as current.
+- On 3 December 2026 the invalid lockfile retry range through `@humanfs/node` was
+  corrected to the official metadata's `^0.4.0`, and a clean `npm ci` passed.
+  Cross-spawn was updated to 7.1.2 for the development-tool security advisory.
+  Keep dated historical install-failure reports distinct from current checks.
 
 ## Git, accounts, and release boundaries
 
