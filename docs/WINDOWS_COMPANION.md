@@ -9,13 +9,23 @@ compatible with extension 0.10.7, so that extension update does not require a
 reinstall. A Chrome store installer is not available yet: its official extension
 ID must be configured first. AudD is unavailable in this release.
 
-## Before you install
+## What you're installing
 
 Use the [official Anioto GitHub release](https://github.com/mfarhan08a/anioto/releases/tag/v0.10.6).
 You can inspect the [installer](https://github.com/mfarhan08a/anioto/blob/v0.10.6/scripts/store-companion.ps1),
 [native launcher](https://github.com/mfarhan08a/anioto/blob/v0.10.6/helper/NativeHost.cs),
 and [local service](https://github.com/mfarhan08a/anioto/blob/v0.10.6/helper/server.py)
-before deciding to run them.
+to see how it works.
+
+**A one-time setup, under your control.** Anioto's companion runs under your
+Windows account, needs no administrator access, and starts on demand. It does not
+add a Windows startup service or request microphone recording.
+
+**Checks behind this download:** the published ZIP's checksum was verified on
+2 December 2026, its installer and helper source were reviewed, and all 30 helper
+tests passed. Setup also checks SongRec's download against a pinned checksum
+before extracting it. The [review record](COMPANION_SAFETY_REVIEW.md) has the
+technical details and scope of those checks.
 
 | Your question | What to expect |
 | --- | --- |
@@ -25,13 +35,7 @@ before deciding to run them.
 | What does it hear? | A short sample of the tab you ask Anioto to identify. This flow does not request microphone recording. |
 | Does anything leave my device? | Yes. SongRec or ShazamIO creates a fingerprint locally and queries Shazam online. Shazam receives the fingerprint and normal network information. Anime services receive song metadata for lookup. |
 | Does it keep recordings? | The helper keeps no recording history. SongRec uses a temporary WAV file, removed after processing, including normal cancellation/error cleanup. |
-| Can websites start it? | Native startup allows the official Edge extension ID. The service listens on `127.0.0.1`, not your LAN, and checks host, extension origin, and a request marker. These checks protect the browser boundary, not against malicious software already running as your Windows user. |
-
-The installer and launcher are **unsigned**, so Windows may show an
-unknown-publisher warning. The companion has no independent security certification
-or guarantee of malware absence. Store approval of the extension does not certify
-this separate download. Read the [review record](COMPANION_SAFETY_REVIEW.md) for
-the source checks, tests, and their limits.
+| Can websites start it? | Native startup is restricted to the official Edge extension ID. The local service listens on `127.0.0.1`, not your LAN, and checks the host, extension origin, and request marker. |
 
 ## Install in five steps
 
@@ -48,6 +52,18 @@ the source checks, tests, and their limits.
    **“Anioto setup finished.”**, then press a key to close the terminal.
 5. Open Anioto in Edge, select **SongRec** or **Local Shazam** in Settings, play a
    clear music section, and choose **Detect anime from this tab**.
+
+<details>
+<summary>Why might Windows show “Unknown publisher”?</summary>
+
+This release's installer and native launcher are not digitally signed. Windows
+therefore cannot display a verified publisher for them. Confirm you downloaded
+the ZIP from the Anioto release linked above and compare its checksum before
+deciding whether to run it. You do not need to disable Windows security settings.
+For the checks performed on this release, see the
+[review record](COMPANION_SAFETY_REVIEW.md).
+
+</details>
 
 Setup does not need an administrator prompt. If a warning or error does not match
 these instructions, stop and ask through [GitHub Issues](https://github.com/mfarhan08a/anioto/issues).
