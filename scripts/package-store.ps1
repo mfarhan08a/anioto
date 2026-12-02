@@ -27,7 +27,8 @@ foreach ($browser in $browsers) {
     $manifest = Get-Content -LiteralPath (Join-Path $bundle 'manifest.json') -Raw | ConvertFrom-Json
     if ($manifest.version -ne $version -or 'nativeMessaging' -notin $manifest.permissions) { throw "Rebuild the $browser store bundle for version $version." }
     if (-not $AllowTestConfiguration -and ($manifest.host_permissions -match '\.example/')) { throw 'Test endpoints cannot be packaged for release. Build with production URLs or pass -AllowTestConfiguration for local packaging tests.' }
-    $unexpected = @(Get-ChildItem -LiteralPath $bundle -Recurse -File | Where-Object { $_.Extension -notin @('.js', '.json', '.html', '.css', '.jpg', '.png', '.svg') })
+    $dataAndNotices = @('japanese-readings.json.gz', 'japanese-readings-NOTICE.txt', 'wanakana-LICENSE.txt')
+    $unexpected = @(Get-ChildItem -LiteralPath $bundle -Recurse -File | Where-Object { $_.Extension -notin @('.js', '.json', '.html', '.css', '.jpg', '.png', '.svg') -and $_.Name -notin $dataAndNotices })
     if ($unexpected.Count) { throw "Unexpected file type in the $browser store bundle. Rebuild from a clean checkout." }
 }
 

@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-25T15:57:09.513Z",
+  "scope": "Live metadata using bundled reading index; not browser capture or recognition.",
+  "observations": [
+    {
+      "song": {
+        "title": "POP IN 2 -ルビー Solo Ver.-",
+        "artist": "B小町 ルビー(CV:伊駒ゆりえ)"
+      },
+      "elapsedMs": 1718,
+      "expected": "Oshi no Ko",
+      "kind": "possible",
+      "passed": true,
+      "matches": [
+        {
+          "id": 166531,
+          "title": "OSHI NO KO Season 2",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “POP IN 2” by B-Komachi for [Oshi no Ko]; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "[Oshi no Ko] 2nd Season",
+          "type": "Insert Song",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166531-dAL5MsqDHUkj.jpg"
+        },
+        {
+          "id": 182587,
+          "title": "OSHI NO KO Season 3",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “POP IN 2” by B-Komachi for [Oshi no Ko]; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "[Oshi no Ko] 3rd Season",
+          "type": "Insert Song",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx182587-fsU8LOjmd7oj.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "World Is Mine (Kaguya&Yachiyo Runami Ver.) [Cpk! Remix]",
+        "artist": "ryo, Kaguya(cv.Yuko Natsuyoshi) & Yachiyo Runami(cv.Saori Hayami)"
+      },
+      "elapsedMs": 1433,
+      "expected": "Cosmic Princess Kaguya",
+      "kind": "confirmed",
+      "passed": true,
+      "matches": [
+        {
+          "id": -1056,
+          "title": "Cosmic Princess Kaguya!",
+          "romajiTitle": "Chou Kaguya-hime!",
+          "sourceUrl": "https://www.youtube.com/watch?v=g6yAXqs7GpQ",
+          "type": "Insert Song",
+          "matchKind": "confirmed",
+          "evidence": "The official film music video credits this specific CPK! remix duet to ryo (supercell), Kaguya and Yachiyo for Cosmic Princess Kaguya!; this is not a credit for every recording titled World Is Mine."
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "おいで!妖精の森",
+        "artist": "gdgd妖精s(三森すずこ/水原薫/明坂聡美)"
+      },
+      "elapsedMs": 1995,
+      "expected": "gdgd Fairies",
+      "kind": "possible",
+      "passed": true,
+      "matches": [
+        {
+          "id": 11809,
+          "title": "gdgd Fairies",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Oide yo! Yousei no Mori” by gdgd Fairies for gdgd Fairies; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "gdgd Fairies",
+          "type": "Opening 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11809-xm8BSgZ9i9vx.jpg"
+        },
+        {
+          "id": 16726,
+          "title": "gdgd Fairies 2",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Oide yo! Yousei no Mori” by gdgd Fairies for gdgd Fairies; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "gdgd Fairies 2",
+          "type": "Opening 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/16726.jpg"
+        },
+        {
+          "id": 20887,
+          "title": "Gekijouban gdgd Fairies tte Iu Eiga wa Dou kana...?",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Oide yo! Yousei no Mori” by gdgd Fairies for Gekijouban gdgd Fairies tte Iu Eiga wa Dou kana...?; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "gdgd Fairies tte Iu Eiga wa Dou kana...?",
+          "type": "Opening 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20887-emRKbeB3NbkI.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Everlasting Song",
+        "artist": "FictionJunction ASUKA"
+      },
+      "elapsedMs": 847,
+      "expected": "Elemental Gelade",
+      "kind": "version",
+      "passed": true,
+      "matches": [
+        {
+          "id": 1250,
+          "title": "Elemental Gelade",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “everlasting song~japanese edition” by FictionJunction ASUKA for Elemental Gelade; the supplied recording has a version or edition label difference.",
+          "matchKind": "version",
+          "romajiTitle": "Erementar Gerad",
+          "type": "Ending 2",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1250-pLME3wBHl6Yt.png"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "I'm the only ghost",
+        "artist": "SICK HACK"
+      },
+      "elapsedMs": 659,
+      "expected": "Bocchi the Rock",
+      "kind": "confirmed",
+      "passed": true,
+      "matches": [
+        {
+          "id": 130003,
+          "title": "BOCCHI THE ROCK!",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Watashi dake Yuurei” by SICK HACK for Bocchi the Rock!.",
+          "matchKind": "confirmed",
+          "romajiTitle": "Bocchi the Rock!",
+          "type": "Insert Song",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130003-HTDmeL4RGeJ4.png"
+        },
+        {
+          "id": 165253,
+          "title": "BOCCHI THE ROCK! Recap Part 1",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Watashi dake Yuurei” by SICK HACK for Bocchi the Rock! Recaps.",
+          "matchKind": "confirmed",
+          "romajiTitle": "Bocchi the Rock! Re:",
+          "type": "Insert Song",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165253-nAwyrMZm4jBA.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "will -TV size-(俺の妹がこんなに可愛いわけがない。)",
+        "artist": "高坂桐乃(竹達彩奈)"
+      },
+      "elapsedMs": 589,
+      "expected": "Oreimo.*2",
+      "kind": "version",
+      "passed": true,
+      "matches": [
+        {
+          "id": 13659,
+          "title": "Oreimo 2",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “will” by Ayana Taketatsu for Oreimo Season 2; the supplied recording has a version or edition label difference.",
+          "matchKind": "version",
+          "romajiTitle": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai.",
+          "type": "Ending 15",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx13659-dKbA53HH9vwR.png"
+        }
+      ]
+    }
+  ]
+}

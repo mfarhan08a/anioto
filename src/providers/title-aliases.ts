@@ -15,6 +15,12 @@ export interface VerifiedTitleAlias {
 
 export const VERIFIED_TITLE_ALIASES: readonly VerifiedTitleAlias[] = [
   {
+    artist: 'SICK HACK',
+    canonicalTitle: 'Watashi Dake Yuurei',
+    aliases: ["I'm the only ghost", 'ワタシダケユウレイ', 'Watashi Dake Yuurei'],
+    evidence: ['https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65945', 'https://music.apple.com/us/album/1759548182'],
+  },
+  {
     artist: 'Lia',
     artistAliases: ['VISUAL ARTS / Key', 'Lia & VISUAL ARTS / Key'],
     canonicalTitle: 'Toki o Kizamu Uta',

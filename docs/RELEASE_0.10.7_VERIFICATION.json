@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "version": "0.10.7",
+  "build": {
+    "status": "passed",
+    "storeTargets": [
+      "edge",
+      "chrome"
+    ],
+    "developmentTargets": [
+      "edge",
+      "chrome",
+      "firefox",
+      "safari"
+    ]
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "tests": {
+    "passed": 443,
+    "files": 30,
+    "branches": 80.52,
+    "lines": 94.02,
+    "statements": 87.82
+  },
+  "helperTests": {
+    "loopbackPermissionRequired": true,
+    "passed": 30
+  },
+  "dependencyAudit": {
+    "advisory": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+    "critical": 1,
+    "criticalPackage": "cross-spawn@7.0.6",
+    "scope": "ESLint development dependency, not bundled in extension or Python companion",
+    "high": 0,
+    "moderate": 6,
+    "status": "release_blocked",
+    "productionOnlyAudit": "passed: zero reported npm vulnerabilities with --omit=dev"
+  },
+  "limitations": [
+    "Existing installed node_modules used; fresh npm ci not verified.",
+    "No fresh store-install or live recognition test in this release preparation.",
+    "Not submitted to stores; existing 0.10.6 release archives unchanged."
+  ],
+  "companionPublicArchive": {
+    "version": "0.10.6",
+    "authenticode": "NotSigned",
+    "sha256": "112471e12d4e0a3e3fefd786c4ccaa18081df15991dba3683977469b7ed4037c",
+    "publicDownloadMatches": true
+  }
+}

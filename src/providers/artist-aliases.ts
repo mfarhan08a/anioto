@@ -7,6 +7,13 @@ export const CARNIVAL_PHANTASM_OPENING_CAST = 'Minami Kuribayashi, Miyuki Hashim
 // The official anime credit names 7!! (seven oops / セブンウップス):
 // https://www.kimiuso.jp/music/04.html and https://7oops.com/
 const GROUPS = [
+  // Same person, independent of recording: https://ayanataketatsu.jp/profile.html
+  ['Ayana Taketatsu', 'Taketatsu Ayana', '竹達彩奈'],
+  // A person's proper-name reading is not safely inferred from ordinary kanji.
+  // https://amuleto.jp/talents/AkesakaSatomi.html
+  ['Satomi Akesaka', 'Akesaka Satomi', '明坂聡美'],
+  // Latin spellings of the same composer's name, independent of any song/role.
+  ['Kenichiro Suehiro', 'Kenichirou Suehiro', '末廣健一郎'],
   // Full Konosuba ending trio; individual members are not equivalent.
   // https://columbia.jp/prod-info/COCC-17103/
   ['Sora Amamiya, Rie Takahashi, Ai Kayano', 'Sora Amamiya, Rie Takahashi & Ai Kayano'],

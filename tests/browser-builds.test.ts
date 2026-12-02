@@ -2,6 +2,17 @@ import { readFile, access } from 'node:fs/promises';
 import { expect, it } from 'vitest';
 
 const read = async (file: string) => JSON.parse(await readFile(file, 'utf8'));
+it('shows the package version consistently in built user-facing pages', async () => {
+  const { version } = await read('package.json');
+  for (const directory of ['dist', 'dist-chrome', 'dist-firefox', 'dist-safari']) {
+    expect((await read(`${directory}/manifest.json`)).version).toBe(version);
+    for (const page of directory === 'dist' || directory === 'dist-chrome' ? ['popup.html', 'options.html'] : ['workspace.html']) {
+      const html = await readFile(`${directory}/${page}`, 'utf8');
+      expect(html).toContain(`v${version}`);
+      expect(html).not.toContain('__ANIOTO_VERSION__');
+    }
+  }
+});
 it('keeps Chrome/Edge capture permissions and a supported minimum browser version', async () => {
   for (const directory of ['dist', 'dist-chrome']) {
     const manifest = await read(`${directory}/manifest.json`);

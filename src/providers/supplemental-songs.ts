@@ -25,6 +25,21 @@ export interface SupplementalSongAssociation {
 
 export const SUPPLEMENTAL_SONGS: readonly SupplementalSongAssociation[] = [
   {
+    id: -1056,
+    title: 'World Is Mine (Kaguya&Yachiyo Runami Ver.) [Cpk! Remix]',
+    artistAliases: [
+      'ryo, Kaguya(cv.Yuko Natsuyoshi) & Yachiyo Runami(cv.Saori Hayami)',
+      'ryo (supercell), Kaguya(cv.Yuko Natsuyoshi) & Yachiyo Runami(cv.Saori Hayami)',
+      'ryo (supercell), Cosmic Princess Kaguya!, Kaguya(cv.Yuko Natsuyoshi) & Yachiyo Runami(cv.Saori Hayami)',
+    ],
+    onlineFirst: true,
+    animeTitle: 'Cosmic Princess Kaguya!',
+    romajiTitle: 'Chou Kaguya-hime!',
+    type: 'Insert Song',
+    sourceUrl: 'https://www.youtube.com/watch?v=g6yAXqs7GpQ',
+    evidence: 'The official film music video credits this specific CPK! remix duet to ryo (supercell), Kaguya and Yachiyo for Cosmic Princess Kaguya!; this is not a credit for every recording titled World Is Mine.',
+  },
+  {
     id: -1001,
     title: 'I Really Want to Stay At Your House',
     artistAliases: ['Rosa Walton', 'Rosa Walton & Hallie Coggins'],

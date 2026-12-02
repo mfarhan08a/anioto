@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-23T15:46:04.189Z",
+  "scope": "Live metadata, using the full bundled reading index; not a browser capture or recognition test.",
+  "dictionaryLoadMs": 290,
+  "observations": [
+    {
+      "song": {
+        "title": "Gekijoron",
+        "artist": "ZAQ"
+      },
+      "elapsedMs": 2466,
+      "expectedId": 15451,
+      "expectedKind": "possible",
+      "passed": true,
+      "matches": [
+        {
+          "id": 15451,
+          "title": "High School DxD NEW",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Gekijouron” by ZAQ, ZAQ Project, Rina Izaku for High School DxD New; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "High School DxD NEW",
+          "type": "Opening 2",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx15451-A5T54vmxUq9t.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "アキハバラ☆だんす☆なう!!",
+        "artist": "Oreno Imoutoga Konnani Kawaii Wakeganai"
+      },
+      "elapsedMs": 1984,
+      "expectedId": 8769,
+      "expectedKind": "possible",
+      "passed": true,
+      "matches": [
+        {
+          "id": 8769,
+          "title": "Oreimo",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Akihabara☆Dance☆Now!!” by Ayana Taketatsu, Kana Hanazawa, Hitomi Nabatame, Hitomi Nabatame, Kana Hanazawa, Ayana Taketatsu for Oreimo; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai",
+          "type": "Ending 11",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx8769-Lat76qlOwdBN.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "ずっと Only You",
+        "artist": "有頂天BOYS"
+      },
+      "elapsedMs": 3280,
+      "expectedId": 21321,
+      "expectedKind": "confirmed",
+      "passed": true,
+      "matches": [
+        {
+          "id": 21321,
+          "title": "Shonen Maid",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Zutto Only You” by Uchouten BOYS for Shounen Maid.",
+          "matchKind": "confirmed",
+          "romajiTitle": "Shounen Maid",
+          "type": "Ending 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21321-1WCJBmHhPqf3.jpg"
+        },
+        {
+          "id": 87538,
+          "title": "Shonen Maid Special",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Zutto Only You” by Uchouten BOYS for Shounen Maid.",
+          "matchKind": "confirmed",
+          "romajiTitle": "Shounen Maid: Onna wa Dokyou, Otoko wa Aikyou?",
+          "type": "Ending 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/87538-82FlTBPd4Wsl.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "夜明け生まれ来る少女 (Instrumental)",
+        "artist": "Yoko Takahashi"
+      },
+      "elapsedMs": 1418,
+      "expectedId": 355,
+      "expectedKind": "version",
+      "passed": true,
+      "matches": [
+        {
+          "id": 355,
+          "title": "Shakugan no Shana",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists a version of “夜明け生まれ来る少女” by Yoko Takahashi for Burning-Eyed Shana.",
+          "matchKind": "version",
+          "romajiTitle": "Shakugan no Shana",
+          "type": "Ending 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx355-tB52QB38leMs.png"
+        },
+        {
+          "id": 12823,
+          "title": "Shakugan no Shana-tan Final Destruction",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists a version of “夜明け生まれ来る少女” by Yoko Takahashi for Shakugan no Shana-tan Final Destruction.",
+          "matchKind": "version",
+          "romajiTitle": "Shakugan no Shana III (Final) Specials",
+          "type": "Ending 2",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/12823.jpg"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "終ワリノ歌",
+        "artist": "Kenichirou Suehiro"
+      },
+      "elapsedMs": 980,
+      "expectedId": 99420,
+      "expectedKind": "confirmed",
+      "passed": true,
+      "matches": [
+        {
+          "id": 99420,
+          "title": "Girls' Last Tour",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Owari no Uta” by MAYUKO & Luminous for Girls' Last Tour.",
+          "matchKind": "confirmed",
+          "romajiTitle": "Shoujo Shuumatsu Ryokou",
+          "type": "Insert Song",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx99420-k5Tel6yRMwA8.png"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Ashiato - Footprints",
+        "artist": "the peggies"
+      },
+      "elapsedMs": 1781,
+      "expectedId": 117193,
+      "expectedKind": "possible",
+      "passed": true,
+      "matches": [
+        {
+          "id": 117193,
+          "title": "My Hero Academia Season 5",
+          "sourceUrl": "https://anisongdb.com/",
+          "evidence": "AnisongDB lists “Ashiato” by the peggies for My Hero Academia; this recording’s full title or performer credit is not confirmed.",
+          "matchKind": "possible",
+          "romajiTitle": "Boku no Hero Academia 5",
+          "type": "Ending 1",
+          "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx117193-E75BlZmDh1aB.jpg"
+        }
+      ]
+    }
+  ]
+}
