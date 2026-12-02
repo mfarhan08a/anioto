@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "version": "0.10.7",
   "build": {
     "status": "passed",
@@ -29,23 +29,23 @@
   },
   "dependencyAudit": {
     "advisory": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-    "critical": 1,
-    "criticalPackage": "cross-spawn@7.0.6",
+    "critical": 0,
+    "criticalPackage": "resolved: cross-spawn@7.1.2",
     "scope": "ESLint development dependency, not bundled in extension or Python companion",
     "high": 0,
     "moderate": 6,
-    "status": "release_blocked",
+    "status": "passed_high_critical_gate",
     "productionOnlyAudit": "passed: zero reported npm vulnerabilities with --omit=dev"
   },
   "limitations": [
-    "Existing installed node_modules used; fresh npm ci not verified.",
-    "No fresh store-install or live recognition test in this release preparation.",
-    "Not submitted to stores; existing 0.10.6 release archives unchanged."
+    "No fresh store-install or live recognition test in this release preparation; capture and companion protocol unchanged.",
+    "Submission and approval are recorded separately; 0.10.6 release archives unchanged."
   ],
   "companionPublicArchive": {
     "version": "0.10.6",
     "authenticode": "NotSigned",
     "sha256": "112471e12d4e0a3e3fefd786c4ccaa18081df15991dba3683977469b7ed4037c",
     "publicDownloadMatches": true
-  }
+  },
+  "cleanInstall": "passed: npm ci against official registry after correcting the retry range"
 }

@@ -1,11 +1,12 @@
 # Anioto 0.10.7
 
-Prepared 2 December 2026. **Draft; not ready for store submission.** The full npm
-audit reports the critical `cross-spawn@7.0.6` development-tool advisory
-[GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m).
-It is pulled in by ESLint and is not bundled into the extension or Python
-companion. A patched dependency update and renewed checks remain release work;
-do not treat passing functional tests as a security-gate pass.
+Prepared 2 December; dependency verification updated 3 December 2026. The
+`cross-spawn@7.0.6` development-tool advisory
+[GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
+was resolved by updating the compatible lockfile entry to **7.1.2**. The stale
+`@humanfs/node` retry range was corrected to match official package metadata.
+A clean `npm ci`, all builds/checks, and the high/critical audit now pass. Six
+moderate development advisories remain; this is not a zero-advisory claim.
 
 This is an extension update; the existing 0.10.6 Windows
 companion remains compatible for the official Edge ID. The Chrome store ID has
@@ -38,10 +39,9 @@ See `GENERAL_LOOKUP_ROOT_CAUSE.md`, `SIX_CASES_LIVE_RESULTS.json`,
 `RECORDING_LABELS_ROOT_CAUSE.md`, and `RECORDING_LABELS_REGRESSIONS.json` for
 metadata behavior and dated live evidence. Live metadata checks do not establish
 browser capture or store-installed behavior. Latest build/test evidence is
-recorded in `RELEASE_0.10.7_VERIFICATION.json`; no new public release archive has
-been published.
+recorded in `RELEASE_0.10.7_VERIFICATION.json`. Edge upload package contents and
+checksum are recorded in `EDGE_PACKAGE_0.10.7.json`.
 
-The existing installed dependency tree is used for verification; the documented
-fresh-install dependency-resolution issue is not claimed fixed by this release.
+Verification was repeated on a fresh dependency install after the lockfile fix.
 Do not overwrite published 0.10.6 archives. Store review/public availability must
 be recorded separately after submission.
