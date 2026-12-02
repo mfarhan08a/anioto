@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-25T15:59:32.038Z",
+  "scope": "Live full anime resolver with screenshot metadata; does not test audio recognition.",
+  "total": 32,
+  "passed": 32,
+  "observations": [
+    {
+      "song": {
+        "title": "スリピス",
+        "artist": "本田華子(CV:木野日菜), オリヴィア(CV:長江里加) & 野村香純(CV:小原好美)"
+      },
+      "elapsedMs": 1061,
+      "passed": true,
+      "matches": [
+        {
+          "id": 101001,
+          "title": "Asobi Asobase - workshop of fun -",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Chikyugi - Spinning Globe",
+        "artist": "Kenshi Yonezu"
+      },
+      "elapsedMs": 675,
+      "passed": true,
+      "matches": [
+        {
+          "id": 109979,
+          "title": "The Boy and the Heron",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Pino To Ameri (Anime Size)",
+        "artist": "Huwie Ishizaki"
+      },
+      "elapsedMs": 610,
+      "passed": true,
+      "matches": [
+        {
+          "id": 1735,
+          "title": "Naruto: Shippuden",
+          "matchKind": "version"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "花咲み",
+        "artist": "シルフィエット(CV:茅野愛衣)"
+      },
+      "elapsedMs": 664,
+      "passed": true,
+      "matches": [
+        {
+          "id": 146065,
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 2",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "終ワリノ歌",
+        "artist": "Kenichiro Suehiro"
+      },
+      "elapsedMs": 643,
+      "passed": true,
+      "matches": [
+        {
+          "id": 99420,
+          "title": "Girls' Last Tour",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "幻想の輪舞",
+        "artist": "Maon Kurosaki"
+      },
+      "elapsedMs": 749,
+      "passed": true,
+      "matches": [
+        {
+          "id": 99470,
+          "title": "Grisaia: Phantom Trigger the Animation",
+          "matchKind": "confirmed"
+        },
+        {
+          "id": 120892,
+          "title": "Grisaia: Phantom Trigger the Animation Stargazer",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "TVアニメ「この素晴らしい世界に祝福を!」エンディング・テーマ「ちいさな冒険者 (TV-size)」",
+        "artist": "Sora Amamiya, Rie Takahashi & Ai Kayano"
+      },
+      "elapsedMs": 626,
+      "passed": true,
+      "matches": [
+        {
+          "id": 21202,
+          "title": "KONOSUBA -God's blessing on this wonderful world!",
+          "matchKind": "version"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Tada Yowai Dakejanakute Bokurawa - NARUTO Syonenhen Version",
+        "artist": "Mass Alert"
+      },
+      "elapsedMs": 617,
+      "passed": true,
+      "matches": [
+        {
+          "id": 20,
+          "title": "Naruto",
+          "matchKind": "version"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Sound of Destiny (Live at Campus Fes) [TV Anime Ver.]",
+        "artist": "Setsuna Ogiso (CV: Madoka Yonezawa)"
+      },
+      "elapsedMs": 610,
+      "passed": true,
+      "matches": [
+        {
+          "id": 18245,
+          "title": "White Album 2",
+          "matchKind": "version"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "夢路らびりんす",
+        "artist": "らびりんず 千矢(CV.原田彩楓)&紺(CV.本渡 楓)&小梅(CV.久保ユリカ)&ノノ(CV.佳村はるか)"
+      },
+      "elapsedMs": 685,
+      "passed": true,
+      "matches": [
+        {
+          "id": 21696,
+          "title": "Urara Meirocho",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "LOVE 2000",
+        "artist": "Anna Yanami (CV: Hikaru Tono)"
+      },
+      "elapsedMs": 629,
+      "passed": true,
+      "matches": [
+        {
+          "id": 171457,
+          "title": "Makeine: Too Many Losing Heroines!",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "STEEL",
+        "artist": "TRUE"
+      },
+      "elapsedMs": 588,
+      "passed": true,
+      "matches": [
+        {
+          "id": 21268,
+          "title": "Mobile Suit GUNDAM Iron Blooded Orphans",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "After All Tsuduru Omoi '13",
+        "artist": "Rena Uehara"
+      },
+      "elapsedMs": 636,
+      "passed": true,
+      "matches": [
+        {
+          "id": 18245,
+          "title": "White Album 2",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "夏を見ていた～「蛍火の杜へ」エンディングテーマ",
+        "artist": "Sizzle Ohtaka"
+      },
+      "elapsedMs": 585,
+      "passed": true,
+      "matches": [
+        {
+          "id": 10408,
+          "title": "Into the Forest of Fireflies' Light",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Wrong World",
+        "artist": "TOGENASHI TOGEARI"
+      },
+      "elapsedMs": 602,
+      "passed": true,
+      "matches": [
+        {
+          "id": 164212,
+          "title": "Girls Band Cry",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "はじまりの場所",
+        "artist": "Rie Murakawa"
+      },
+      "elapsedMs": 747,
+      "passed": true,
+      "matches": [
+        {
+          "id": 103049,
+          "title": "Forest of Piano Season 2",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "ベラフの子守歌",
+        "artist": "Kevin Penkin"
+      },
+      "elapsedMs": 722,
+      "passed": true,
+      "matches": [
+        {
+          "id": 114745,
+          "title": "Made in Abyss: The Golden City of the Scorching Sun",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Anone",
+        "artist": "Yuna (CV: Maki Kawase)"
+      },
+      "elapsedMs": 1357,
+      "passed": true,
+      "matches": [
+        {
+          "id": 114340,
+          "title": "Kuma Kuma Kuma Bear",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Lullaby In the Peaceful Light",
+        "artist": "Masakatsu Takagi"
+      },
+      "elapsedMs": 725,
+      "passed": true,
+      "matches": [
+        {
+          "id": 12355,
+          "title": "Wolf Children",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Comedy",
+        "artist": "Gen Hoshino"
+      },
+      "elapsedMs": 673,
+      "passed": true,
+      "matches": [
+        {
+          "id": 140960,
+          "title": "SPY x FAMILY",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "The secret of happiness",
+        "artist": "Akane Kumada"
+      },
+      "elapsedMs": 619,
+      "passed": true,
+      "matches": [
+        {
+          "id": 156415,
+          "title": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Rhapsody of Blue Sky",
+        "artist": "Fhána"
+      },
+      "elapsedMs": 1148,
+      "passed": true,
+      "matches": [
+        {
+          "id": 107717,
+          "title": "Miss Kobayashi's Dragon Maid S",
+          "matchKind": "confirmed"
+        },
+        {
+          "id": 21776,
+          "title": "Miss Kobayashi's Dragon Maid",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "瞳ニ映ル景色",
+        "artist": "Kenichirou Suehiro"
+      },
+      "elapsedMs": 575,
+      "passed": true,
+      "matches": [
+        {
+          "id": 99420,
+          "title": "Girls' Last Tour",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "インキャインパルス (feat. Ikepy & KSKN)",
+        "artist": "本田華子(CV:木野日菜), オリヴィア(CV:長江里加), 野村香純(CV:小原好美) feat. Ikepy & KSKN"
+      },
+      "elapsedMs": 605,
+      "passed": true,
+      "matches": [
+        {
+          "id": 101001,
+          "title": "Asobi Asobase - workshop of fun -",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Hengen Jizaino Majikaru Star",
+        "artist": "GRANRODEO"
+      },
+      "elapsedMs": 587,
+      "passed": true,
+      "matches": [
+        {
+          "id": 16894,
+          "title": "Kuroko's Basketball 2",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Toki Wo Kizamu Uta (TV Animation Ver.)",
+        "artist": "VISUAL ARTS / Key"
+      },
+      "elapsedMs": 575,
+      "passed": true,
+      "matches": [
+        {
+          "id": 4181,
+          "title": "Clannad: After Story",
+          "matchKind": "version"
+        },
+        {
+          "id": 6351,
+          "title": "Clannad: Another World, Kyou Chapter",
+          "matchKind": "version"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Chika Dance",
+        "artist": "Gudrap"
+      },
+      "elapsedMs": 965,
+      "passed": true,
+      "matches": [
+        {
+          "id": 101921,
+          "title": "Kaguya-sama: Love is War",
+          "matchKind": "possible"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Love Supreme!",
+        "artist": "Fhána"
+      },
+      "elapsedMs": 625,
+      "passed": true,
+      "matches": [
+        {
+          "id": 107717,
+          "title": "Miss Kobayashi's Dragon Maid S",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "Destination of the journey",
+        "artist": "Hana Hope"
+      },
+      "elapsedMs": 572,
+      "passed": true,
+      "matches": [
+        {
+          "id": 145728,
+          "title": "Spice and Wolf: Merchant Meets the Wise Wolf",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "目覚めの唄",
+        "artist": "Yuiko Ohara"
+      },
+      "elapsedMs": 608,
+      "passed": true,
+      "matches": [
+        {
+          "id": 108465,
+          "title": "Mushoku Tensei: Jobless Reincarnation",
+          "matchKind": "confirmed"
+        },
+        {
+          "id": 127720,
+          "title": "Mushoku Tensei: Jobless Reincarnation",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "With love from the closet",
+        "artist": "Hitori Gotoh"
+      },
+      "elapsedMs": 586,
+      "passed": true,
+      "matches": [
+        {
+          "id": 130003,
+          "title": "Bocchi the Rock!",
+          "matchKind": "confirmed"
+        },
+        {
+          "id": 165253,
+          "title": "Bocchi the Rock! Recaps",
+          "matchKind": "confirmed"
+        }
+      ]
+    },
+    {
+      "song": {
+        "title": "我こそがアインズ・ウール・ゴウン",
+        "artist": "Syuji Katayama"
+      },
+      "elapsedMs": 328,
+      "passed": true,
+      "matches": [
+        {
+          "id": 98874,
+          "title": "Overlord: The Dark Warrior",
+          "matchKind": "confirmed"
+        },
+        {
+          "id": 20832,
+          "title": "Overlord",
+          "matchKind": "confirmed"
+        }
+      ]
+    }
+  ]
+}

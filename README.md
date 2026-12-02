@@ -12,7 +12,7 @@
 
 Anioto identifies a song from the current tab’s audio and looks up its documented anime connections. Results bring together anime artwork, English and romaji titles, song credits, and links to the sources.
 
-> **Release status** · Version 0.10.6 is being prepared for Microsoft Edge certification with SongRec and Local Shazam. AudD is unavailable in this first store release. See [Windows companion setup](docs/WINDOWS_COMPANION.md), the [release checklist](docs/STORE_RELEASE.md), and [verification record](docs/STORE_VERIFICATION.md).
+> **Release status** · This branch prepares version **0.10.7** with improved Japanese and recording-version lookup. The previous store package is 0.10.6; pushing source changes does not update the store listing. SongRec and Local Shazam require the [Windows companion](docs/WINDOWS_COMPANION.md); AudD remains unavailable. See [0.10.7 changes](docs/RELEASE_0.10.7.md) and the [release checklist](docs/STORE_RELEASE.md).
 
 ![Anioto result interface with illustrative song data](docs/store-assets/anioto-result.png)
 

@@ -1,8 +1,9 @@
 import type { AnimeMatch, Song } from '../contracts';
 import { canonicalArtistForTitle, canonicalBaseTitleFor, canonicalTitleFor } from './title-aliases';
 import { normalizeSongText, withoutFeaturedCredit } from './song-titles';
-import { performerNames, samePerformers, scriptKey, titleDiscoveryQueries } from './credit-matching';
+import { performerNames, possibleTitleSpelling, releaseTitleClue, samePerformers, sameScriptText, titleDiscoveryQueries } from './credit-matching';
 import { canonicalArtist } from './artist-aliases';
+import { hasKanji, prepareJapaneseReadings } from './japanese-readings';
 
 const API = 'https://anisongdb.com/api/search_request';
 const HOMEPAGE = 'https://anisongdb.com/';
@@ -42,15 +43,13 @@ function candidateArtists(candidate: Json): string[] {
 
 function classify(candidate: Json, song: Song, exactTitle: string, baseTitle: string | undefined, ignoreSpacing: boolean): 'confirmed' | 'version' | 'possible' | undefined {
   if (typeof candidate.songName !== 'string' || !candidate.songName.trim()) return undefined;
-  const normalize = (value: string) => {
-    const normalized = normalizeSongText(value);
-    return ignoreSpacing ? scriptKey(value) : normalized;
-  };
-  const title = normalize(canonicalTitleFor(candidate.songName, song.artist));
-  const expected = normalize(exactTitle);
-  const base = baseTitle ? normalize(baseTitle) : undefined;
-  if (!title || (title !== expected && title !== base)) return undefined;
-  const creditTitle = baseTitle !== undefined && title === base ? baseTitle : exactTitle;
+  const title = canonicalTitleFor(candidate.songName, song.artist);
+  const equal = (a: string, b: string) => ignoreSpacing ? sameScriptText(a, b) : normalizeSongText(a) === normalizeSongText(b);
+  const exact = equal(title, exactTitle);
+  const base = baseTitle !== undefined && equal(title, baseTitle);
+  const candidateBase = canonicalBaseTitleFor(candidate.songName, song.artist);
+  const sourceVersion = candidateBase !== undefined && equal(candidateBase, baseTitle ?? exactTitle);
+  const creditTitle = base && baseTitle !== undefined ? baseTitle : exactTitle;
   const artistKey = canonicalArtistForTitle(creditTitle, song.artist);
   const credits = Array.isArray(candidate.artists) ? candidate.artists.filter(record) : [];
   const fullCredits = [typeof candidate.songArtist === 'string' ? candidate.songArtist : '',
@@ -58,8 +57,15 @@ function classify(candidate: Json, song: Song, exactTitle: string, baseTitle: st
     ...(credits.length === 1 ? aliases(credits[0]!) : [])];
   const artistMatch = fullCredits.some(name => name.trim() && canonicalArtistForTitle(creditTitle, name) === artistKey)
     || lineupMatches(candidate, song.artist);
-  if (artistMatch) return base && base !== expected && title === base ? 'version' : 'confirmed';
-  return ignoreSpacing ? undefined : 'possible';
+  if (exact || base || sourceVersion) {
+    if (artistMatch) return sourceVersion || (base && baseTitle !== undefined && !equal(baseTitle, exactTitle)) ? 'version' : 'confirmed';
+    return !ignoreSpacing || /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(exactTitle) ? 'possible' : undefined;
+  }
+  if (!ignoreSpacing) return undefined;
+  if (artistMatch && possibleTitleSpelling(baseTitle ?? exactTitle, title)) return 'possible';
+  const animeNames = [candidate.animeENName, candidate.animeJPName, ...(Array.isArray(candidate.animeAltName) ? candidate.animeAltName : [])]
+    .filter((name): name is string => typeof name === 'string' && !!name.trim());
+  return releaseTitleClue(baseTitle ?? exactTitle, song.artist, title, animeNames) ? 'possible' : undefined;
 }
 
 function aliases(value: Json): string[] {
@@ -118,12 +124,12 @@ function searchResults(candidates: unknown[], song: Song, exactTitle: string, ba
     const malId = linkedId(item, 'myanimelist');
     const id = anilistId ?? (malId ? -malId : undefined);
     if (!matchKind || !title || !anime || !id) continue;
-    matchedTitles.add(normalizeSongText(title));
+    matchedTitles.add(normalizeSongText(canonicalBaseTitleFor(title, song.artist) ?? title));
     const evidence = matchKind === 'confirmed'
       ? `AnisongDB lists “${title}” by ${artists.join(', ')} for ${anime}.`
       : matchKind === 'version'
-        ? `AnisongDB lists a version of “${baseTitle}” by ${song.artist} for ${anime}.`
-        : `AnisongDB lists “${title}” by ${artists.join(', ') || 'an unverified artist'} for ${anime}; the performer ${song.artist} is not confirmed.`;
+        ? `AnisongDB lists “${title}” by ${artists.join(', ')} for ${anime}; the supplied recording has a version or edition label difference.`
+        : `AnisongDB lists “${title}” by ${artists.join(', ') || 'an unverified artist'} for ${anime}; this recording’s full title or performer credit is not confirmed.`;
     const next: AnisongMatch = {
       id, title: anime, sourceUrl: HOMEPAGE, evidence, matchKind,
       ...(romajiTitle ? { romajiTitle } : {}),
@@ -185,6 +191,7 @@ export async function resolveAnisongDB(song: Song, signal?: AbortSignal): Promis
           return [];
         });
         const candidates = [...titleSearch, ...discovery];
+        if (hasKanji(`${exactTitle} ${song.artist}`)) await prepareJapaneseReadings(controller.signal);
         const exact = searchResults(candidates, song, exactTitle, baseTitle);
         if (exact.some(match => match.matchKind !== 'possible')) return exact;
         const spacingMatch = searchResults(candidates, song, exactTitle, baseTitle, true);

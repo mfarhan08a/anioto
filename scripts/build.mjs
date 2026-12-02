@@ -25,6 +25,8 @@ const targets = selected === 'all' ? (store ? ['edge', 'chrome'] : ['edge', 'chr
 if (targets.some(target => !['edge', 'chrome', 'firefox', 'safari'].includes(target))) throw new Error(`Invalid browser target: ${selected}`);
 if (store && targets.some(target => target !== 'edge' && target !== 'chrome')) throw new Error('Store packages currently support Edge and Chrome.');
 const base = JSON.parse(await readFile('public/manifest.json', 'utf8'));
+const packageVersion = JSON.parse(await readFile('package.json', 'utf8')).version;
+if (base.version !== packageVersion) throw new Error('Manifest and package versions must match.');
 for (const browser of targets) {
   const directory = store ? `dist-store-${browser}` : browser === 'edge' ? 'dist' : `dist-${browser}`;
   const outdir = path.resolve(root, directory);
@@ -32,7 +34,7 @@ for (const browser of targets) {
   await rm(outdir, { recursive: true, force: true });
   await mkdir(outdir, { recursive: true });
   const portable = browser === 'firefox' || browser === 'safari';
-  const sharedFiles = ['style.css', 'anioto-tokens.css', 'anioto-icon.png', 'wanakana-LICENSE.txt'];
+  const sharedFiles = ['style.css', 'anioto-tokens.css', 'anioto-icon.png', 'wanakana-LICENSE.txt', 'japanese-readings.json.gz', 'japanese-readings-NOTICE.txt'];
   const files = [...sharedFiles, ...(portable ? ['portable.html', 'workspace.html']
     : ['anioto.css', 'anioto-manga.jpg', 'anioto-icons.svg', 'popup.html', 'options.html', 'offscreen.html', 'audio-capture-worklet.js'])];
   for (const file of files) {
@@ -52,6 +54,11 @@ for (const browser of targets) {
     await writeFile(path.join(outdir, 'options.html'), localOptions.slice(0, start) + storeOptions + localOptions.slice(end));
   }
   await writeFile(path.join(outdir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+  for (const file of files.filter(file => file.endsWith('.html'))) {
+    const destination = path.join(outdir, file);
+    const html = await readFile(destination, 'utf8');
+    await writeFile(destination, html.replaceAll('__ANIOTO_VERSION__', packageVersion));
+  }
   await build({
     entryPoints: portable ? { 'portable-launcher': 'src/portable-launcher.ts', 'portable-workspace': 'src/portable-workspace.ts' }
       : { background: 'src/background.ts', offscreen: 'src/offscreen.ts', popup: 'src/popup.ts', options: 'src/options.ts' },

@@ -1,5 +1,10 @@
 # Recurring anime lookup failures: root causes and shared fixes
 
+Historical first-pass report. The subsequent Japanese reading work and
+`RECORDING_LABELS_ROOT_CAUSE.md` extend this analysis. In particular, Akihabara
+now resolves as a **possible contextual connection** (not a confirmed translated
+identity); the unresolved section below records the original investigation.
+
 Analyzed 23 November 2026 against release commit `5f0615b` and the earlier
 development cases. Audio recognition and anime credit lookup are separate stages:
 both supplied screenshots already contain a recognized song. Their failure is in

@@ -10,9 +10,9 @@ const cases = [
   { title: 'ひとりじゃない', artist: 'DEEN', expectedIds: [225] },
   { title: 'サクラサク', artist: 'Megumi Hayashibara', expectedIds: [189, 191, 192] },
   { title: 'ヒトリゴト', artist: 'ClariS', expectedIds: [21685, 100523] },
-  // These fixtures must remain unresolved until a metadata source proves their
-  // translated title/credit equivalence. Do not turn the fixtures into production aliases.
-  { title: 'アキハバラ☆だんす☆なう!!', artist: 'Oreno Imoutoga Konnani Kawaii Wakeganai', expectedIds: [], limitation: 'Translated loanwords; release credit is the anime name.' },
+  // An exact anime release credit and distinctive title token now support a
+  // possible connection; this does not confirm a translation or performer identity.
+  { title: 'アキハバラ☆だんす☆なう!!', artist: 'Oreno Imoutoga Konnani Kawaii Wakeganai', expectedIds: [8769], limitation: 'Possible contextual connection; translated loanwords and performer remain unverified.' },
   { title: 'らぶりぃでびる', artist: 'オカルト研究部ガールズ, リアス・グレモリー(CV:日笠陽子), 姫島朱乃(CV:伊藤 静), アーシア・アルジェント(CV:浅倉杏美), 塔城小猫(CV:竹達彩奈), ゼノヴィア(CV:種田梨沙) & ギャスパー・ヴラディ(CV:佐倉綾音)', expectedIds: [], limitation: 'Translated loanwords and Japanese group/actor credits.' },
 ];
 const report = { date: new Date().toISOString(), scope: 'Live AnisongDB metadata only; not browser audio recognition. Empty expectedIds record unresolved cases, not recognition successes.', runs: [] };
