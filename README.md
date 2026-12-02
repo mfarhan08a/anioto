@@ -6,13 +6,15 @@
 
 **Find the anime behind the music playing in your browser.**
 
-[Get started](#get-started) · [How it works](#how-it-works) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Report an issue](https://github.com/mfarhan08a/anioto/issues)
+[Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/anioto-anime-song-finder/jbnlofkgdcmfkpafncbenbhbmoicpnnk) · [Get started](#get-started) · [How it works](#how-it-works) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Report an issue](https://github.com/mfarhan08a/anioto/issues)
 
 </div>
 
 Anioto identifies a song from the current tab’s audio and looks up its documented anime connections. Results bring together anime artwork, English and romaji titles, song credits, and links to the sources.
 
-> **Release status** · This branch prepares version **0.10.7** with improved Japanese and recording-version lookup. The previous store package is 0.10.6; pushing source changes does not update the store listing. SongRec and Local Shazam require the [Windows companion](docs/WINDOWS_COMPANION.md); AudD remains unavailable. See [0.10.7 changes](docs/RELEASE_0.10.7.md) and the [release checklist](docs/STORE_RELEASE.md).
+> **Available on Microsoft Edge Add-ons** · [Get Anioto for Edge](https://microsoftedge.microsoft.com/addons/detail/anioto-anime-song-finder/jbnlofkgdcmfkpafncbenbhbmoicpnnk), then follow the [Windows companion setup](docs/WINDOWS_COMPANION.md) to identify tab audio. Manual song search works without the companion.
+>
+> **Development version** · This branch prepares **0.10.7** with improved Japanese and recording-version lookup. These source changes are not yet a store update. AudD remains unavailable. See [0.10.7 changes](docs/RELEASE_0.10.7.md).
 
 ![Anioto result interface with illustrative song data](docs/store-assets/anioto-result.png)
 
@@ -44,7 +46,9 @@ The automatic companion installer targets **Windows x64 and Chromium browsers**.
 
 ## Get started
 
-You need **Node.js 22.12 or newer**, npm, and Edge or Chrome. SongRec and Local Shazam also need the Windows companion. Internet access is required for recognition and anime metadata.
+For everyday use, [install Anioto from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/anioto-anime-song-finder/jbnlofkgdcmfkpafncbenbhbmoicpnnk) and complete the [one-time Windows companion setup](docs/WINDOWS_COMPANION.md). You do not need Node.js or Developer mode for the store installation. Internet access is required for recognition and anime metadata.
+
+The following instructions are for **building from source** with Node.js 22.12 or newer, npm, and Edge or Chrome.
 
 ### 1. Build the extension
 
